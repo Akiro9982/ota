@@ -7,6 +7,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: feed
+  cancel-in-progress: false
+
 jobs:
   feed:
     if: "!startsWith(github.event.release.tag_name, 'target-files-')"
