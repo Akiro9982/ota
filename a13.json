@@ -1,16 +1,16 @@
 [
   {
-    "datetime": 1795181733,
+    "datetime": 1795228346,
     "type": "UNOFFICIAL",
     "version": "24.0",
     "files": [
       {
-        "filename": "lineage-24.0-20261120-UNOFFICIAL-a13.zip",
+        "filename": "lineage-24.0-20261121-UNOFFICIAL-a13.zip",
         "os_patch_level": "2026-11-01",
         "os_sdk_level": 37,
-        "sha256": "a5fbf93c3b574b24f17f9f83ad18e7af4877df85fe0e213bb53c208d884a11c8",
-        "size": 1750008018,
-        "url": "https://github.com/Akiro9982/ota/releases/download/a13-1795181733/lineage-24.0-20261120-UNOFFICIAL-a13.zip"
+        "sha256": "1bc71321660138e869390f1f2a306dacef6cdf92b767346f119cc0a6c2f4da74",
+        "size": 1747026460,
+        "url": "https://github.com/Akiro9982/ota/releases/download/a13-1795219624/lineage-24.0-20261121-UNOFFICIAL-a13.zip"
       }
     ]
   }
